@@ -9,8 +9,12 @@ A compact, repeatable formula for AI Shorts: one hook template, one caption syst
 ## Run it
 
 ```sh
-cat README.md
+node main.ts
 ```
+
+This prints the distilled 278-character formula and writes it to
+`entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`). The full formula below is
+the long form of the same three locks.
 
 Pick a topic, fill the three lock templates below, render with the tool chain in
 Section 4, and run the 6-step repeatability checklist in Section 6. One topic,
